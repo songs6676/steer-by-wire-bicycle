@@ -1,0 +1,12 @@
+[
+  {
+    "path": "bicycle\\Drivers\\STM32F1xx_HAL_Driver\\Inc\\stm32f1xx_hal_iwdg.h",
+    "url": "https://raw.githubusercontent.com/STMicroelectronics/stm32f1xx-hal-driver/v1.1.10/Inc/stm32f1xx_hal_iwdg.h",
+    "sha256": "883be5c6a54c902ec982659bfe91641c6d7e92a61526046c8da2c355c1189015"
+  },
+  {
+    "path": "bicycle\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_iwdg.c",
+    "url": "https://raw.githubusercontent.com/STMicroelectronics/stm32f1xx-hal-driver/v1.1.10/Src/stm32f1xx_hal_iwdg.c",
+    "sha256": "97bc362abf4af0788139d4c46379a7a595d714cecab22bac4520f557502aa659"
+  }
+]
